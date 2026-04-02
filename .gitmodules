@@ -1,0 +1,6 @@
+[submodule "server"]
+	path = server
+	url = https://github.com/Suraj-nishad78/Insta-Post-Server.git
+[submodule "client"]
+	path = client
+	url = https://github.com/Suraj-nishad78/Insta-Post-Client.git
